@@ -686,6 +686,19 @@ export const CHARACTER_OPTIONS: CharacterOption[] = [
       "死中に活",
     ],
   },
+  {
+    name: "アステリア",
+    yomi: "アステリア",
+    type: "AR",
+    uniqueKeyOptions: [
+      "見えざる守護",
+      "復讐者",
+      "ゴリアテ領域",
+      "再会の約束",
+      "結果志向",
+      "探求の道",
+    ],
+  },
   // SRキャラ
   {
     name: "グローザ",
