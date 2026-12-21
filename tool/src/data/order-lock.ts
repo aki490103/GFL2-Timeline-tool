@@ -83,6 +83,7 @@ export const ORDER_LOCK: OrderLock = {
     "ウェルロッド",
     "フェアリン",
     "コレダ",
+    "アステリア",
   ],
   uniqueKeys: [
     [
@@ -525,6 +526,14 @@ export const ORDER_LOCK: OrderLock = {
       "我が名を知れ",
       "死中に活",
     ],
+    [
+      "見えざる守護",
+      "復讐者",
+      "ゴリアテ領域",
+      "再会の約束",
+      "結果志向",
+      "探求の道",
+    ],
   ],
   weapons: [
     "ハートハンター",
@@ -586,6 +595,7 @@ export const ORDER_LOCK: OrderLock = {
     "レティセンス",
     "ヴァルトファング",
     "チェルノボグ",
+    "懺悔の羅針盤",
   ],
   commonKeys: [
     "（汎用）攻撃%会心率",
@@ -653,6 +663,7 @@ export const ORDER_LOCK: OrderLock = {
     "ヴァンダイン則（ウェルロッド）",
     "ブルブル威嚇（フェアリン）",
     "殺戮視界（コレダ）",
+    "蒼穹を仰ぐ者（アステリア）",
   ],
   summons: [
     "ガーディアン（ペーペーシャ）",
