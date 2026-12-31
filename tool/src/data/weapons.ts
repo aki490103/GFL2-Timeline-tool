@@ -271,6 +271,11 @@ export const WEAPON_OPTIONS: WeaponOption[] = [
     yomi: "ザンゲノラシンバン",
     type: "AR",
   },
+  {
+    name: "スノトラ",
+    yomi: "スノトラ",
+    type: "AR",
+  },
   // 走行計画武器
   {
     name: "PapaFigo",

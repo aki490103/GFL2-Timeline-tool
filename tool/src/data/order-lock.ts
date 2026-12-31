@@ -84,6 +84,7 @@ export const ORDER_LOCK: OrderLock = {
     "フェアリン",
     "コレダ",
     "アステリア",
+    "セシリア",
   ],
   uniqueKeys: [
     [
@@ -534,6 +535,7 @@ export const ORDER_LOCK: OrderLock = {
       "結果志向",
       "探求の道",
     ],
+    ["情緒安定", "愛嬌", "軽やか身かわし", "無害偽装", "致命看破", "自己激励"],
   ],
   weapons: [
     "ハートハンター",
@@ -596,6 +598,7 @@ export const ORDER_LOCK: OrderLock = {
     "ヴァルトファング",
     "チェルノボグ",
     "懺悔の羅針盤",
+    "スノトラ",
   ],
   commonKeys: [
     "（汎用）攻撃%会心率",
@@ -664,6 +667,7 @@ export const ORDER_LOCK: OrderLock = {
     "ブルブル威嚇（フェアリン）",
     "殺戮視界（コレダ）",
     "蒼穹を仰ぐ者（アステリア）",
+    "思いやりの先（セシリア）",
   ],
   summons: [
     "ガーディアン（ペーペーシャ）",

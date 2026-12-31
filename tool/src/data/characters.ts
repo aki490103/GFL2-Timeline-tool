@@ -699,6 +699,19 @@ export const CHARACTER_OPTIONS: CharacterOption[] = [
       "探求の道",
     ],
   },
+  {
+    name: "セシリア",
+    yomi: "セシリア",
+    type: "AR",
+    uniqueKeyOptions: [
+      "情緒安定",
+      "愛嬌",
+      "軽やか身かわし",
+      "無害偽装",
+      "致命看破",
+      "自己激励",
+    ],
+  },
   // SRキャラ
   {
     name: "グローザ",
